@@ -55,8 +55,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ```css
 :root {
-  --global-theme-color: #9c5b3f;
-  --global-hover-color: #7e4a33;
+  --global-theme-color: #d17546;
+  --global-hover-color: #b85c32;
 }
 ```
 

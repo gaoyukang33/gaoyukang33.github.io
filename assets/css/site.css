@@ -75,12 +75,12 @@ h1, h2, h3, h4, h5, h6 {
 
 .top-social-links a:hover {
   color: var(--global-theme-color);
-  background-color: rgba(156, 91, 63, .08);
+  background-color: rgba(209, 117, 70, .10);
   text-decoration: none;
 }
 
 html[data-theme="dark"] .top-social-links a:hover {
-  background-color: rgba(216, 160, 122, .16);
+  background-color: rgba(240, 177, 132, .16);
 }
 
 /* Icon definitions trimmed from the bundled Font Awesome build. */
@@ -530,12 +530,12 @@ body.search-open {
 
 .search-result:hover,
 .search-result.active {
-  background: rgba(156, 91, 63, .08);
+  background: rgba(209, 117, 70, .10);
 }
 
 [data-theme="dark"] .search-result:hover,
 [data-theme="dark"] .search-result.active {
-  background: rgba(216, 160, 122, .16);
+  background: rgba(240, 177, 132, .16);
 }
 
 .search-result-mark {
