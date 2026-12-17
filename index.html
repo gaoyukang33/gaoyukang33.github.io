@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Yukang Gao</title>
+  <meta name="author" content="Yukang Gao">
+  <meta name="description" content="Personal website of Yukang Gao — humanoid motion, motion retargeting, and human–object–scene interaction.">
+  <meta name="keywords" content="Yukang Gao, humanoid robots, motion retargeting, robot learning, human-object interaction, HKUST">
+  <meta property="og:title" content="Yukang Gao">
+  <meta property="og:description" content="Humanoid motion, motion retargeting, and human–object–scene interaction.">
+  <meta property="og:type" content="profile">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/usagi-favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/usagi-favicon-32.png">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/img/usagi-favicon-256.png">
+  <script>
+    (function () {
+      try {
+        var setting = localStorage.getItem("theme") || "system";
+        if (setting !== "system" && setting !== "light" && setting !== "dark") {
+          setting = "system";
+        }
+        var dark = setting === "dark" ||
+          (setting === "system" &&
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.setAttribute("data-theme-setting", setting);
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme-setting", "system");
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="fixed-top-nav">
+  <header>
+    <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <button class="navbar-toggler collapsed ml-auto" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar top-bar"></span>
+          <span class="icon-bar middle-bar"></span>
+          <span class="icon-bar bottom-bar"></span>
+        </button>
+        <div class="collapse navbar-collapse text-right" id="navbarNav">
+          <ul class="navbar-nav ml-auto flex-nowrap">
+            <li class="nav-item active">
+              <a class="nav-link" href="#about" aria-current="location">About <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#news">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#selected-publications">Publications</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#internship">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <button id="search-toggle" class="search-toggle" type="button" title="Search" aria-label="Search the site" aria-haspopup="dialog" aria-controls="search-modal" aria-expanded="false">
+                <span class="nav-link"><span class="search-hint">⌘ K</span> <i class="ti ti-search" aria-hidden="true"></i></span>
+              </button>
+            </li>
+            <li class="toggle-container">
+              <button id="light-toggle" type="button" title="Change theme" aria-label="Change theme">
+                <i class="ti ti-sun-moon" id="light-toggle-system" aria-hidden="true"></i>
+                <i class="ti ti-moon-filled" id="light-toggle-dark" aria-hidden="true"></i>
+                <i class="ti ti-sun-filled" id="light-toggle-light" aria-hidden="true"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div id="progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main class="container mt-5" role="main">
+    <div class="post">
+      <header class="post-header" id="about">
+        <h1 class="post-title"><span class="font-weight-bold">Yukang</span> Gao</h1>
+        <p class="desc">MPhil@<a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">HKUST(GZ)</a></p>
+      </header>
+
+      <article>
+        <div class="clearfix">
+          <p>I am a second-year MPhil student in Robotics and Autonomous Systems at The Hong Kong University of Science and Technology (Guangzhou), supervised by Prof. <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97" target="_blank" rel="noopener">Renjing Xu</a>, and a member of the <a href="https://hclab-gz.github.io/" target="_blank" rel="noopener">Humanoid Computing Lab (HCL)</a>. I am currently a research intern at <a href="https://noitomrobotics.com/" target="_blank" rel="noopener">Noitom Robotics</a>, working with <a href="https://leihan.org/" target="_blank" rel="noopener">Lei Han</a>. Before that, I received my bachelor's degree from <a href="https://www.hit.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology</a> in 2025.</p>
+
+          <p><strong>Research Interests:</strong> My research centers on human-centric embodied AI, with a particular focus on human–object–scene interaction and generation. I am also interested in building scalable data and learning pipelines that translate human interaction data into robot-ready capabilities.</p>
+
+          <p>I'm always happy to chat about research, new ideas, and collaborations. Feel free to <a href="mailto:ygao489@connect.hkust-gz.edu.cn">email me</a>!</p>
+
+          <div class="top-social-links" aria-label="Contact and social profiles">
+            <a href="https://scholar.google.com/citations?user=nU0FaU8AAAAJ&amp;hl=en" title="Google Scholar" aria-label="Google Scholar" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>
+            <a href="https://github.com/gaoyukang33" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/yukang-gao-77963b3a7/" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="mailto:ygao489@connect.hkust-gz.edu.cn" title="Email" aria-label="Email"><i class="far fa-envelope" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <h2 id="news"><a class="section-link" href="news.html">News</a></h2>
+        <div class="news">
+          <div class="table-responsive" style="max-height: 60vw">
+            <table class="table table-sm table-borderless">
+              <tbody>
+                <tr>
+                  <th scope="row" style="width: 20%">Dec 2026</th>
+                  <td>We released <strong>InterWeave</strong>, a data and generation framework for full-body human–object–scene interaction. Check out the <a href="https://arxiv.org/abs/2612.05040" target="_blank" rel="noopener">paper</a>, <a href="https://huggingface.co/datasets/gaoyukang33/InterWeave" target="_blank" rel="noopener">dataset</a>, and <a href="https://gaoyukang33.github.io/InterWeave.web/" target="_blank" rel="noopener">project page</a>. <span class="news-emoji" aria-hidden="true">🚀</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" style="width: 20%">Nov 2026</th>
+                  <td><strong>PFM-HR</strong> is accepted to <strong>AAAI 2027</strong>! Check out the <a href="https://arxiv.org/abs/2608.03227" target="_blank" rel="noopener">paper</a> and <a href="https://gaoyukang33.github.io/PFM-HR.web/" target="_blank" rel="noopener">project page</a>. <span class="news-emoji" aria-hidden="true">🎉</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" style="width: 20%">Sep 2026</th>
+                  <td><strong>PDF-HR</strong> is accepted to <strong>NeurIPS 2026</strong> as a <strong>Poster</strong>! Check out the <a href="https://arxiv.org/abs/2602.04851" target="_blank" rel="noopener">paper</a>, <a href="https://gaoyukang33.github.io/PDF-HR/" target="_blank" rel="noopener">project page</a>, and <a href="https://github.com/gaoyukang33/PDF_HR" target="_blank" rel="noopener">code</a>. <span class="news-emoji" aria-hidden="true">🎉</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" style="width: 20%">Jun 2026</th>
+                  <td><strong>IKMR</strong> is accepted to the <strong>RSS 2026 Workshop RoboData</strong>. See the <a href="https://cybercal.github.io/webpage.ikmr/" target="_blank" rel="noopener">project page</a>. <span class="news-emoji" aria-hidden="true">🎉</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <section id="selected-publications" aria-label="Selected publications">
+          <div class="selected-publications-heading">
+            <h2>Selected Publications</h2>
+            <a href="https://scholar.google.com/citations?user=nU0FaU8AAAAJ&amp;hl=en" target="_blank" rel="noopener">All Publications →</a>
+          </div>
+
+          <div class="publications selected-publications">
+            <ol class="bibliography">
+
+              <li>
+                <div class="row">
+                  <div class="col col-sm-4 abbr">
+                    <figure>
+                      <span class="pub-badge">arXiv 2026</span>
+                      <video class="preview z-depth-1 rounded" loop muted playsinline autoplay preload="metadata" poster="assets/img/publication_preview/interweave-poster.webp" aria-label="InterWeave research demo">
+                        <source src="assets/video/interweave.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                      </video>
+                    </figure>
+                  </div>
+                  <div id="gao2026interweave" class="col-sm-8">
+                    <div class="title"><a href="https://arxiv.org/abs/2612.05040" target="_blank" rel="noopener">InterWeave: Bring Human–Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation</a></div>
+                    <div class="author">
+                      <em>Yukang Gao</em>, <a href="https://cybercal.github.io/" target="_blank" rel="noopener">Xingyu Chen</a>, Yi Gu, <a href="https://hanyang9.github.io/" target="_blank" rel="noopener">Hanyang Cao</a>, Yangchen Zhou, Fanghai Zhang, Ruoli Dai, <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97" target="_blank" rel="noopener">Renjing Xu<sup>†</sup></a>, and <a href="https://leihan.org/" target="_blank" rel="noopener">Lei Han<sup>†</sup></a>
+                    </div>
+                    <div class="periodical"><em>arXiv preprint</em>, 2026</div>
+                    <div class="links">
+                      <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false">Abs</a>
+                      <a href="https://arxiv.org/abs/2612.05040" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">arXiv</a>
+                      <a href="https://huggingface.co/datasets/gaoyukang33/InterWeave" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Dataset</a>
+                      <a href="https://gaoyukang33.github.io/InterWeave.web/" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Website</a>
+                      <a href="https://github.com/gaoyukang33/InterWeave" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Code</a>
+                    </div>
+                    <div class="abstract hidden">
+                      <p>Generating human-object-scene interactions (HOSI) requires coordinating scene-scale navigation and object transport with fine-grained hand-object contact. Existing human-object interaction datasets capture detailed human-object motions without scene geometry, whereas human-scene interaction datasets lack articulated object manipulation, leaving paired supervision for both capabilities scarce. We present InterWeave, a data and generation framework for full-body HOSI synthesis with articulated hands in indoor scenes. InterWeave voxelizes HOI swept volumes on a metric grid shared with indoor scenes to enable geometry-aware scene grounding and continuous collision verification, yielding 24 hours of motion (13,910 sequences) across 54 scenes. Building on this data, InterWeave decomposes generation across scene and contact scales: a global-to-local diffusion model first generates scene-compatible human and object trajectories together with body articulation from dynamic voxel observations; an object-centric refiner then preserves the established scene-level motion and jointly denoises contact-related articulation and a dense hand–surface relation field, using persistent surface anchors to suppress contact drift over time. Experiments show that InterWeave consistently outperforms prior methods on HOSI generation and transfers well to unseen scenes.</p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="row">
+                  <div class="col col-sm-4 abbr">
+                    <figure>
+                      <span class="pub-badge">arXiv 2026</span>
+                      <video class="preview z-depth-1 rounded" loop muted playsinline autoplay preload="metadata" poster="assets/img/publication_preview/handquery-poster.jpg" aria-label="HandQuery research demo">
+                        <source src="assets/video/handquery.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                      </video>
+                    </figure>
+                  </div>
+                  <div id="gu2026handquery" class="col-sm-8">
+                    <div class="title"><a href="https://arxiv.org/abs/2611.36369" target="_blank" rel="noopener">HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction</a></div>
+                    <div class="author">
+                      Yi Gu<sup>*</sup>, Xuanhua Chen<sup>*</sup>, Yupei Zeng, <a href="https://hanyang9.github.io/" target="_blank" rel="noopener">Hanyang Cao</a>, Mingxi Xu, <em>Yukang Gao</em>, Yangchen Zhou, Fanghai Zhang, Weiming Zhang, Jiaxu Wang, Kang Du, Zhengyang Shen, and <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97" target="_blank" rel="noopener">Renjing Xu</a>
+                    </div>
+                    <div class="periodical"><em>arXiv preprint</em>, 2026</div>
+                    <div class="links">
+                      <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false">Abs</a>
+                      <a href="https://arxiv.org/abs/2611.36369" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">arXiv</a>
+                      <a href="https://reconworldlab.github.io/handquery/" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Website</a>
+                      <a href="https://github.com/ReconWorldLab/handquery" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Code</a>
+                      <a href="https://huggingface.co/ReconWorldLab/HandQuery" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Hugging Face</a>
+                    </div>
+                    <div class="abstract hidden">
+                      <p>High-accuracy hand motion capture typically relies on marker-based optical systems or instrumented gloves, yet applications such as visual imitation learning and hand-object interaction analysis require faithful visual observations of bare hands. Existing markerless methods often process views independently or aggregate them frame by frame, leaving complementary evidence across cameras and time underexploited. We present HandQuery, a dense 4D hand reconstruction framework for synchronized and calibrated multi-view videos. HandQuery integrates spatial, temporal, and geometry-aware cross-view fusion within the visual encoder, then uses independent MANO vertex queries to predict dense 2D surface landmarks, visibility, and uncertainty. This formulation supports flexible vertex selection during both training and inference. Uncertainty-aware multi-view MANO fitting integrates the predicted 2D observations into 4D hand meshes. To provide consistent dense supervision and broaden training diversity, we construct synthetic multi-view hand videos with varied appearances and camera configurations. Experiments demonstrate strong accuracy across five real-world benchmarks and robustness to fewer cameras. In zero-shot evaluation on a newly captured studio dataset, HandQuery reduces mean per-vertex error by approximately 39% relative to the strongest baseline.</p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="row">
+                  <div class="col col-sm-4 abbr">
+                    <figure>
+                      <span class="pub-badge">AAAI 2027</span>
+                      <img src="assets/img/publication_preview/pfmhr.jpg" class="preview z-depth-1 rounded" alt="PFM-HR method overview" loading="lazy">
+                    </figure>
+                  </div>
+                  <div id="gao2026pfmhr" class="col-sm-8">
+                    <div class="title"><a href="https://arxiv.org/abs/2608.03227" target="_blank" rel="noopener">PFM-HR: Pose Flow Matching for Humanoid Robots</a></div>
+                    <div class="author">
+                      <em>Yukang Gao<sup>*</sup></em>, Yi Gu<sup>*</sup>, Yangchen Zhou<sup>*</sup>, <a href="https://cybercal.github.io/" target="_blank" rel="noopener">Xingyu Chen</a>, Zhaorui Wang, Fanghai Zhang, <a href="https://hanyang9.github.io/" target="_blank" rel="noopener">Hanyang Cao</a>, Zhengyang Shen, Ji Ma, Runhan Zhang, Lei Han, and <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97" target="_blank" rel="noopener">Renjing Xu<sup>†</sup></a>
+                    </div>
+                    <div class="periodical"><em>AAAI</em> 2027</div>
+                    <div class="links">
+                      <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false">Abs</a>
+                      <a href="https://arxiv.org/abs/2608.03227" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">arXiv</a>
+                      <a href="https://gaoyukang33.github.io/PFM-HR.web/" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Website</a>
+                      <a href="https://github.com/gaoyukang33/PFM-HR" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Code</a>
+                    </div>
+                    <div class="abstract hidden">
+                      <p>Motion priors improve reinforcement learning for physics-based humanoid tracking, but temporal priors require ordered motion clips, while pose priors provide limited guidance for policy-induced pose transitions. We present Pose Flow Matching for Humanoid Robots (PFM-HR), a reusable flow matching prior trained directly on large-scale unordered pose data. PFM-HR introduces the Pose Geometry Score (PGS), which quantifies how joint coordinate changes during rollouts align with the local geometry of pose variation captured by the prior. Using PGS to modulate the tracking reward guides policy exploration toward structured pose changes while keeping the prior frozen across tracking tasks. Experiments demonstrate that PFM-HR improves both single-motion and general motion tracking, especially for highly dynamic motions.</p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="row">
+                  <div class="col col-sm-4 abbr">
+                    <figure>
+                      <span class="pub-badge">NeurIPS 2026</span>
+                      <img src="assets/img/publication_preview/pdfhr.jpg" class="preview z-depth-1 rounded" alt="PDF-HR method overview" loading="lazy">
+                    </figure>
+                  </div>
+                  <div id="gu2026pdfhr" class="col-sm-8">
+                    <div class="title"><a href="https://arxiv.org/abs/2602.04851" target="_blank" rel="noopener">PDF-HR: Pose Distance Fields for Humanoid Robots</a></div>
+                    <div class="author">
+                      Yi Gu<sup>*</sup>, <em>Yukang Gao<sup>*</sup></em>, Yangchen Zhou<sup>*</sup>, <a href="https://cybercal.github.io/" target="_blank" rel="noopener">Xingyu Chen</a>, Yixiao Feng, Mingle Zhao, Yunyang Mo, Zhaorui Wang, Lixin Xu, and <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97" target="_blank" rel="noopener">Renjing Xu<sup>†</sup></a>
+                    </div>
+                    <div class="periodical"><em>NeurIPS</em> 2026 (Poster)</div>
+                    <div class="links">
+                      <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false">Abs</a>
+                      <a href="https://arxiv.org/abs/2602.04851" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">arXiv</a>
+                      <a href="https://gaoyukang33.github.io/PDF-HR/" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Website</a>
+                      <a href="https://github.com/gaoyukang33/PDF_HR" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Code</a>
+                    </div>
+                    <div class="abstract hidden">
+                      <p>Pose and motion priors play a crucial role in humanoid robotics. Although such priors have been widely studied in human motion recovery (HMR), their adoption for humanoid robots remains limited, largely due to the scarcity of high-quality humanoid motion data. We introduce Pose Distance Fields for Humanoid Robots (PDF-HR), a lightweight prior that represents the robot pose distribution as a continuous and differentiable manifold. Given an arbitrary pose, PDF-HR predicts its distance to a large corpus of retargeted robot poses, yielding a smooth measure of pose plausibility that is well suited for optimization and control. PDF-HR can be integrated as a reward shaping term, a regularizer, or a standalone plausibility scorer across diverse pipelines. We evaluate PDF-HR on single-trajectory motion tracking, general motion tracking, style-based motion mimicry, and general motion retargeting, where this plug-and-play prior consistently strengthens strong baselines.</p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="row">
+                  <div class="col col-sm-4 abbr">
+                    <figure>
+                      <span class="pub-badge">arXiv 2026</span>
+                      <video class="preview z-depth-1 rounded" loop muted playsinline autoplay preload="metadata" poster="assets/img/publication_preview/umr-poster.jpg" aria-label="UMR research demo">
+                        <source src="assets/video/umr.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                      </video>
+                    </figure>
+                  </div>
+                  <div id="cao2026umr" class="col-sm-8">
+                    <div class="title"><a href="https://arxiv.org/abs/2609.02134" target="_blank" rel="noopener">Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence</a></div>
+                    <div class="author">
+                      <a href="https://hanyang9.github.io/" target="_blank" rel="noopener">Hanyang Cao<sup>*</sup></a>, Yuetong Fang<sup>*</sup>, Taesoo Kwon<sup>*</sup>, Runyi Yu, Ji Ma, Jing Tan, Yangchen Zhou, Baoze Du, Yi Gu, <em>Yukang Gao</em>, Ruoli Dai, <a href="https://leihan.org/" target="_blank" rel="noopener">Lei Han<sup>†</sup></a>, and <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97" target="_blank" rel="noopener">Renjing Xu<sup>†</sup></a>
+                    </div>
+                    <div class="periodical"><em>arXiv preprint</em>, 2026</div>
+                    <div class="links">
+                      <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false">Abs</a>
+                      <a href="https://arxiv.org/abs/2609.02134" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">arXiv</a>
+                      <a href="https://hanyang9.github.io/UMR/umr_project.html" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Website</a>
+                      <a href="https://github.com/hanyang9/UMR" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Code</a>
+                    </div>
+                    <div class="abstract hidden">
+                      <p>Humanoid learning increasingly relies on transforming vast and diverse human motion data into high-quality robot reference trajectories. However, retargeting human motion to humanoid robots is challenging due to substantial differences in morphology, degrees of freedom, joint ranges, and kinematic constraints between humans and robots. Existing retargeting methods typically address these differences by defining human-robot correspondence through hand-crafted sparse keypoints or body-part pairs. As a result, retargeting quality depends heavily on manual semantic design, limiting scalability across motion sources and robot morphologies and providing only sparse guidance for reproducing detailed poses and interactions. We present Unified Motion Retargeting (UMR), a framework that learns dense point cloud correspondence without requiring manually designed human-robot mappings. By treating exterior point clouds as a unified interface between human motion and humanoid robots, UMR decouples retargeting from source-specific skeletal semantics and robot-specific topology. The learned dense correspondence provides fine-grained geometric anchors for constrained point cloud matching optimization, enabling surface-level pose alignment and direct transfer of interaction contacts. Experiments demonstrate that UMR unifies retargeting across heterogeneous motion sources, robot embodiments, and downstream scenarios while achieving higher motion fidelity and plausibility than state-of-the-art methods.</p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="row">
+                  <div class="col col-sm-4 abbr">
+                    <figure>
+                      <span class="pub-badge">RSS 2026 Workshop</span>
+                      <img src="assets/img/publication_preview/ikmr.jpg" class="preview z-depth-1 rounded" alt="IKMR overview" loading="lazy">
+                    </figure>
+                  </div>
+                  <div id="chen2026ikmr" class="col-sm-8">
+                    <div class="title"><a href="https://arxiv.org/abs/2509.15443" target="_blank" rel="noopener">Human Motion as Humanoid Robot Data: A Scalable Whole-body Motion Transfer via Implicit Kinodynamic Motion Retargeting</a></div>
+                    <div class="author">
+                      <a href="https://cybercal.github.io/" target="_blank" rel="noopener">Xingyu Chen</a>, Hanyu Wu, Sikai Wu, Mingliang Zhou, Diyun Xiang, Haodong Zhang, Yangchen Zhou, <em>Yukang Gao</em>, Yi Gu, and Renjing Xu
+                    </div>
+                    <div class="periodical"><em>RSS 2026 Workshop RoboData</em></div>
+                    <div class="links">
+                      <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false">Abs</a>
+                      <a href="https://arxiv.org/abs/2509.15443" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">arXiv</a>
+                      <a href="https://cybercal.github.io/webpage.ikmr/" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">Website</a>
+                    </div>
+                    <div class="abstract hidden">
+                      <p>Human-to-humanoid imitation learning offers a promising path to address the data scarcity bottleneck in robotics by using abundant human motion collections. Scaling this paradigm requires retargeting motion that is both physically valid and fast enough for dataset-scale synthesis. We introduce Implicit Kinodynamic Motion Retargeting (IKMR), a neural data transformation pipeline. IKMR uses a skeleton-based graph convolutional dual autoencoder to map cross-structural human and humanoid kinematic configurations into a shared latent space, followed by a physics-informed refinement phase that learns a robust motion prior from simulated tracking feedback. Shifting computation from online optimization to offline inference lets IKMR process more than 5,000 frames per second, while the learned prior filters high-frequency noise and spatial jitter from source motion.</p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            
+            </ol>
+          </div>
+          <p class="small text-muted selected-pubs-note"><sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.</p>
+        </section>
+
+        <section class="experience" id="internship" aria-labelledby="internship-heading">
+          <h2 id="internship-heading">Internship Experience</h2>
+          <ul class="list-unstyled">
+            <li class="experience-entry mb-3">
+              <div class="experience-logo">
+                <img src="assets/img/experience/noitom.png" alt="Noitom Robotics logo" width="128" height="80" loading="lazy">
+              </div>
+              <div class="experience-details">
+                <div class="d-flex justify-content-between flex-wrap">
+                  <strong>Noitom Robotics</strong>
+                  <span class="text-muted">Jun 2026 – Present</span>
+                </div>
+                <div>Research Intern</div>
+                <div>Human–Object–Scene Interaction and Generation with <a href="https://leihan.org/" target="_blank" rel="noopener">Lei Han</a></div>
+                <div class="text-muted">Shenzhen, China</div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="experience" id="education" aria-labelledby="education-heading">
+          <h2 id="education-heading">Education</h2>
+          <ul class="list-unstyled">
+            <li class="experience-entry mb-3">
+              <div class="experience-logo experience-logo--hkust">
+                <img src="assets/img/education/hkust-gz.png" alt="HKUST (Guangzhou) logo" width="128" height="80" loading="lazy">
+              </div>
+              <div class="experience-details">
+                <div class="d-flex justify-content-between flex-wrap">
+                  <strong>The Hong Kong University of Science and Technology (Guangzhou)</strong>
+                </div>
+                <div>MPhil in Robotics and Autonomous Systems, supervised by Prof. <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97" target="_blank" rel="noopener">Renjing Xu</a></div>
+                <div class="text-muted">2025–2027</div>
+              </div>
+            </li>
+            <li class="experience-entry mb-3">
+              <div class="experience-logo experience-logo--hit">
+                <img src="assets/img/education/hit.png" alt="Harbin Institute of Technology logo" width="128" height="80" loading="lazy">
+              </div>
+              <div class="experience-details">
+                <div class="d-flex justify-content-between flex-wrap">
+                  <strong><a href="https://www.hit.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology</a></strong>
+                </div>
+                <div>BEng in Electromagnetic Field and Wireless Technology</div>
+                <div class="text-muted">2021–2025</div>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="fixed-bottom" role="contentinfo">
+    <div class="container mt-0">
+      &copy; Copyright <span data-current-year>2026</span> Yukang Gao. <span class="footer-sep">·</span> Design based on <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a>.
+    </div>
+  </footer>
+
+  <a id="back-to-top" href="#" aria-label="Back to top"><span aria-hidden="true">↑</span></a>
+
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="search-panel">
+      <div class="search-field">
+        <i class="ti ti-search" aria-hidden="true"></i>
+        <input id="search-input" class="search-input" type="text" inputmode="search" autocomplete="off" spellcheck="false" placeholder="Search papers, news, and pages" aria-label="Search">
+        <button class="search-close" type="button" aria-label="Close search">×</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+      <div id="search-empty" class="search-empty" hidden>No matches. Try “PFM-HR”, “retargeting”, or “news”.</div>
+      <div class="search-footer">
+        <span><span class="search-key">↑</span><span class="search-key">↓</span> navigate <span class="search-key">enter</span> open <span class="search-key">esc</span> close</span>
+        <span><span class="search-key">⌘</span><span class="search-key">K</span> search</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
