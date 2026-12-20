@@ -95,5 +95,4 @@ licensed under the Apache License 2.0.
 - HKUST (Guangzhou), Harbin Institute of Technology, Noitom Robotics, and
   Westlake University logos are trademarks of their respective institutions and
   are used here for identification only. The Noitom Robotics logo was taken from
-  its official website; the Westlake University emblem was taken from
-  <https://www.urongda.com/logos/4133014626>.
+  its official website.

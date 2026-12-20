@@ -184,8 +184,8 @@
       label: "Section",
       title: "Internship Experience",
       href: "index.html#internship",
-      snippet: "Research internships at Noitom Robotics and Westlake University (OCSL), spanning HOSI generation and silicon photonic integrated circuits.",
-      keywords: "internship experience noitom robotics westlake university ocs lab silicon photonics integrated circuits research intern hosi human-object-scene interaction generation"
+      snippet: "Research experience at Noitom Robotics and Westlake University (OCSL), spanning HOSI generation and silicon photonic integrated circuits.",
+      keywords: "internship experience noitom robotics westlake university ocs lab silicon photonics integrated circuits research assistant ra research intern hosi human-object-scene interaction generation"
     },
     {
       label: "Section",
