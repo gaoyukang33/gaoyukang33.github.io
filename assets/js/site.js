@@ -184,8 +184,8 @@
       label: "Section",
       title: "Internship Experience",
       href: "index.html#internship",
-      snippet: "Research Intern at Noitom Robotics in Shenzhen, working on human–object–scene interaction and generation with Lei Han.",
-      keywords: "internship experience noitom robotics research intern hosi human-object-scene interaction generation"
+      snippet: "Research internships at Noitom Robotics and Westlake University (OCSL), spanning HOSI generation and silicon photonic integrated circuits.",
+      keywords: "internship experience noitom robotics westlake university ocs lab silicon photonics integrated circuits research intern hosi human-object-scene interaction generation"
     },
     {
       label: "Section",

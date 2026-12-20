@@ -92,7 +92,8 @@ licensed under the Apache License 2.0.
 - The InterWeave teaser video (`assets/video/interweave.mp4`, 720p version) and its
   poster (`assets/img/publication_preview/interweave-poster.webp`) were taken from
   the [InterWeave project page](https://gaoyukang33.github.io/InterWeave.web/).
-- HKUST (Guangzhou), Harbin Institute of Technology, and Noitom Robotics logos
-  are trademarks of their respective institutions and are used here for
-  identification only. The Noitom Robotics logo was taken from its official
-  website.
+- HKUST (Guangzhou), Harbin Institute of Technology, Noitom Robotics, and
+  Westlake University logos are trademarks of their respective institutions and
+  are used here for identification only. The Noitom Robotics logo was taken from
+  its official website; the Westlake University emblem was taken from
+  <https://www.urongda.com/logos/4133014626>.
